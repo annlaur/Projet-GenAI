@@ -1,0 +1,10 @@
+data/
+models/
+outputs/
+__pycache__/
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.npy
+*.npz
+.env
