@@ -1,0 +1,1 @@
+variant,date,protocol_sha256,n,accuracy,cnn_real_accuracy,coverage,min_class_accuracy,diversity,real_diversity,diversity_ratio,kid_cnn,kid_std,train_seconds,generation_seconds_100,train_device,generation_device,acc_apple,acc_sun,acc_house,acc_tree,acc_umbrella,acc_cat,acc_fish,acc_car,acc_bicycle,acc_butterfly
