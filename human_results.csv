@@ -1,0 +1,6 @@
+source,participants,judgments,judged_real
+real,10,40,0.85
+vae,10,40,0.475
+gan,10,40,0.125
+ddpm_ddim_20,10,40,0.225
+latent_ddim_20,10,40,0.65
